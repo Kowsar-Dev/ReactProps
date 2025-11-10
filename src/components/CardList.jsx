@@ -4,7 +4,7 @@ import users from "../userProfile/users";
 
 export default function CardList() {
   return (
-    <div className="p-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+    <div className=" flex flex-col gap-20 justify-center items-center ">
       {users.map((user) => (
         <Card
           key={user.id}
